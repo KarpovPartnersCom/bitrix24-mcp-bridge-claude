@@ -1,0 +1,6 @@
+PassengerAppRoot "/path/to/your/site/public_html"
+PassengerAppType node
+PassengerStartupFile app.js
+PassengerNodejs "/path/to/node"
+SetEnv BITRIX_WEBHOOK_URL "https://your-portal.bitrix24.ru/rest/<user_id>/<webhook_code>/"
+SetEnv MCP_PATH_SECRET "generate-a-long-random-secret-here"
