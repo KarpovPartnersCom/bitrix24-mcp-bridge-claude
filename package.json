@@ -1,0 +1,21 @@
+{
+  "name": "bitrix-mcp-bridge",
+  "version": "1.0.0",
+  "description": "MCP bridge that exposes Bitrix24 CRM/Tasks via a REST webhook, for connecting Claude (or any MCP client) to Bitrix24.",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.30.0",
+    "express": "^5.2.1",
+    "zod": "^4.4.3",
+    "undici": "^5.28.4"
+  }
+}
